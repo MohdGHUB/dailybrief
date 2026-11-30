@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T21:16:40+03:00",
+  "sources_unavailable": [
+    "Daily Tribune"
+  ],
+  "bahrain": [
+    {
+      "title": "Shura Council rejects 80% Bahraini hiring quota on government projects",
+      "summary": "The Shura Council voted down a proposed law that would have forced private firms working on government projects to staff at least 80% of their workforce with Bahrainis. Members said a blanket quota would deter investors, raise costs and limit flexibility on major projects.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414333"
+        }
+      ]
+    },
+    {
+      "title": "Electronic transactions law changes go to the King for ratification",
+      "summary": "The Shura Council unanimously approved amendments to the 2018 Electronic Communications and Transactions Law, already passed by Parliament, to widen the use of electronic services and public-private cooperation. The bill now goes to His Majesty King Hamad for ratification.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414331"
+        }
+      ]
+    },
+    {
+      "title": "MPs probing power and water bills demand records from EWA",
+      "summary": "A parliamentary probe committee examining electricity and water charges has formally asked the Electricity and Water Authority for records on billing practices, tariff calculations and subsidies, using its powers under Article 69 of the Constitution.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414350"
+        }
+      ]
+    },
+    {
+      "title": "Saudi-side toll gates on King Fahd Causeway moved from today",
+      "summary": "The King Fahd Causeway Authority relocated the toll gates on the Saudi side to a new location from 10am on Monday 30 November. Drivers crossing are advised to follow the new signs when approaching the gates.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414429"
+        }
+      ]
+    },
+    {
+      "title": "National Cyber Security Centre launches resilience programmes for key sectors",
+      "summary": "The NCSC unveiled a National Cybersecurity Maturity Programme and a National Cybersecurity Risk Assessment programme, a common framework to measure readiness and find weaknesses across government bodies and critical industries.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414349"
+        }
+      ]
+    },
+    {
+      "title": "Fifth Muharraq Nights festival opens tomorrow",
+      "summary": "The fifth edition of the Muharraq Nights festival starts on Tuesday, bringing cultural events to the alleyways and heritage sites of historic Muharraq.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414376"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Bitcoin ETFs head for worst month on record with $5.78 billion outflows",
+      "summary": "US spot bitcoin ETFs lost $5.78 billion in November up to Friday, about 28% above the previous monthly record, after five straight weeks of outflows. Their assets fell 27% to $71.34 billion, and bitcoin traded near $59,640, down 22.8% over the month.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+        }
+      ]
+    },
+    {
+      "title": "WLFI crash exposes World Liberty's borrowing on Dolomite",
+      "summary": "After WLFI fell over 50% and USD1 briefly slipped to $0.94, Bitquery data showed World Liberty owed $31.2 million in Dolomite's $105 million USD1 pool, which had almost no liquidity left for withdrawals. Dolomite was co-founded by World Liberty's CTO.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits"
+        }
+      ]
+    },
+    {
+      "title": "Strategy buys 1,195 bitcoin as it leaves MSCI indexes",
+      "summary": "Strategy spent $71.5 million on 1,195 BTC at about $59,842 each, taking its holdings to 852,500 BTC, ahead of its removal from MSCI equity indexes at Monday's close, along with Metaplanet. MSTR shares fell 2.4% premarket to $79.65.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "France's Senate backs fivefold rise in fines for crypto platforms",
+      "summary": "French senators approved the first part of the 2027 budget with a fine of 50,000 euros, up from 10,000 euros, per refused tax authority information request for crypto platforms and financial firms. It is not law yet; the full budget vote is on 9 December.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Binance opens trading in over 1,000 Hong Kong stocks and ETFs",
+      "summary": "From Tuesday eligible Binance users can buy more than 1,000 Hong Kong-listed stocks and ETFs as tokenized securities using USDC, with some offered as round-the-clock bStocks. Binance also plans a tokenized IPO programme once regulators approve it.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Binance emergency fund reported to hold no bitcoin",
+      "summary": "According to a CoinDesk headline, Binance's emergency fund no longer holds bitcoin, months after buying 15,000 BTC.",
+      "links": [
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
+        }
+      ]
+    }
+  ]
+}
