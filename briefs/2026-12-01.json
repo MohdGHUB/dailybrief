@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:33:41+03:00",
+  "sources_unavailable": [
+    "Daily Tribune"
+  ],
+  "bahrain": [
+    {
+      "title": "BD 76 million King Faisal Highway upgrade moves closer to approval",
+      "summary": "Parliament's financial and economic affairs committee unanimously backed the law approving an Islamic Development Bank financing deal for a BD 76 million overhaul of King Faisal Highway, and sent it for urgent scheduling. The project aims to cut peak journeys from about 20 minutes to three.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414473"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain-listed companies' Q3 profits fall 31.3% to $365.8 million",
+      "summary": "Combined third-quarter net profits of companies listed in Bahrain dropped 31.3% year on year to $365.8 million, a sharp slowdown for the local market.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414480"
+        }
+      ]
+    },
+    {
+      "title": "National strategy launched to protect patents, trademarks and designs",
+      "summary": "The Industry and Commerce Ministry launched a National Industrial Property Strategy, built with the World Intellectual Property Organisation, to encourage use of patents, trademarks and industrial designs to protect innovation, attract investment and support entrepreneurs under Vision 2030.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414342"
+        }
+      ]
+    },
+    {
+      "title": "Muharraq Nights offers free shuttles, boats and 3,100 parking spaces",
+      "summary": "Land and sea transport will run throughout the Muharraq Nights festival, with about 1,100 free parking spaces near the venues and 2,000 more between Shaikh Hamad Bridge and Shaikh Isa bin Salman Bridge. The festival has around 450 activities.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414479"
+        }
+      ]
+    },
+    {
+      "title": "NBB names Ahmed Al Ghamdi as chief executive for Saudi Arabia",
+      "summary": "National Bank of Bahrain appointed Ahmed Al Ghamdi as CEO of its Saudi operations from 13 December. He succeeds Mansour Alsaghayer, who retires after eight years leading the KSA branch.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414482"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain Bourse to host Arab capital markets conference on Thursday",
+      "summary": "Bahrain Bourse and the Arab Federation of Capital Markets will hold The Market 2.0 conference on Thursday at the Four Seasons Hotel Bahrain Bay.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414343"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Bitcoin ETFs end November with record $6.2 billion outflows",
+      "summary": "US spot bitcoin ETFs lost $6.2 billion in November, 37.5% above the previous monthly record, as bitcoin fell 23.1%, its worst month since June 2022. ETF assets dropped to about $69 billion. Bitcoin has since bounced to around $61,000.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
+        }
+      ]
+    },
+    {
+      "title": "Abu Dhabi court sets six-week deadline to return Binance hack funds",
+      "summary": "An ADGM judge kept a six-week deadline for 11 companies holding assets linked to the $6.3 billion Binance hack to hand them over, and let Binance seek enforcement in Singapore. About $2.86 billion of the stolen funds has been frozen or recovered so far.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Sberbank opens crypto wallets as Russia brings trading into regulation",
+      "summary": "Russia's largest bank began rolling out BTC, ETH and USDT wallets in its app, with retail buyers capped at 300,000 rubles ($3,600) a year per intermediary and required to pass a test. CoinDesk also reports Russia blocked crypto purchases by investors from 'unfriendly' countries for six months.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months"
+        }
+      ]
+    },
+    {
+      "title": "French bank's $133 million hack was November's largest crypto-linked theft",
+      "summary": "Attackers who stole about $133 million from Credit Mutuel Arkea through a service provider swapped it into Ether and Monero, PeckShield said. Crypto-related hacks totalled $268 million in November. The bank said customer assets were not affected.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Trump Media borrows $450 million against its bitcoin to clear debt",
+      "summary": "Trump Media borrowed about $450 million against its bitcoin and used it with cash to buy back all $883.5 million of its convertible notes due 2028. It said it may sell unpledged bitcoin to fund operations after its planned merger with TAE Technologies.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Report says Binance executive handled drug-linked funds after US settlement",
+      "summary": "According to a CoinDesk headline citing a report, a Binance executive handled funds linked to drug traffickers after the exchange's $4.3 billion US settlement.",
+      "links": [
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement"
+        }
+      ]
+    }
+  ]
+}
