@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T21:44:06+03:00",
+  "sources_unavailable": [
+    "Daily Tribune"
+  ],
+  "bahrain": [
+    {
+      "title": "Bahrain Bourse falls for a fifth month in a row",
+      "summary": "The Bahrain Bourse All Share Index dropped 1.7% in November to close at 1,799, its fifth consecutive monthly decline, extending a weak run for the local stock market.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414716"
+        }
+      ]
+    },
+    {
+      "title": "NBB names Isa Hasan Maseeh as group chief executive from January",
+      "summary": "National Bank of Bahrain appointed Isa Hasan Maseeh as group CEO effective 1 January 2027. The bank says he will lead its next phase of local and regional expansion, with a focus on digital transformation and Bahraini talent.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414674"
+        }
+      ]
+    },
+    {
+      "title": "Saudi group opens surgical consumables factory at Ras Zuwayed",
+      "summary": "Saudi-based Eram Holdings launched Astron Healthcare's plant in the Ras Zuwayed Industrial Area to make GCC-made surgical consumables such as packs and drapes, aiming to strengthen regional medical supply chains.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414585"
+        }
+      ]
+    },
+    {
+      "title": "Ministers inspect progress on the Bahrain Marina waterfront project",
+      "summary": "EDB chief executive and Sustainable Development Minister Noor Al Khulaif and Tourism Minister Fatima Al Sairafi toured Bahrain Marina to review construction, investment plans and its role in the property and tourism sectors.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414101"
+        }
+      ]
+    },
+    {
+      "title": "Works Ministry issues updated technical specifications for construction",
+      "summary": "The Works Ministry is promoting the third edition of its 2026 Technical Specifications for Construction Works, meant to unify technical standards and raise the quality of construction and infrastructure projects in Bahrain.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1413998"
+        }
+      ]
+    },
+    {
+      "title": "Bank ABC expands sustainable finance as client emissions dominate footprint",
+      "summary": "Bank ABC is widening its sustainable finance products across the Middle East, North Africa and Turkiye. Its sustainability chief said emissions financed through corporate clients make up 99% of the bank's environmental footprint.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414483"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Bitcoin crashes to a 28-month low near $52,000 on quantum security fears",
+      "summary": "Bitcoin fell as much as 12.7% to about $52,000 after the NSA and other US agencies urged a fast move to quantum-resistant cryptography, citing new AI maths abilities. Up to $200 billion left the crypto market and liquidations hit $1.82 billion.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
+        }
+      ]
+    },
+    {
+      "title": "Trump Media's bitcoin loan nears its liquidation zone as prices fall",
+      "summary": "A filing shows Trump Media's $200 million Blockchain.com loan started at a 74% loan-to-value with liquidation at 87% and no price hedge, implying a trigger near $49,200 to $51,500. Bitcoin briefly traded around $51,000 on Thursday.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
+        }
+      ]
+    },
+    {
+      "title": "California becomes at least the 14th US state to sue Kalshi",
+      "summary": "California's attorney general sued Kalshi, calling its sports event contracts illegal bookmaking, and is seeking an injunction plus $2,500 penalties per violation. Kalshi says it is a federally regulated derivatives exchange outside state control.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit"
+        }
+      ]
+    },
+    {
+      "title": "South Korea delays its 22% crypto gains tax again, now to 2029",
+      "summary": "The National Assembly pushed the crypto tax back two years to January 2029, the fourth delay, and added a three-year loss carryforward. Exchanges must still start reporting transaction data from 1 January 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
+        }
+      ]
+    },
+    {
+      "title": "ApeChain exploit drains $9.9 million and breaks ApeCoin's fixed supply",
+      "summary": "A bug in ApeChain's yield feature let an attacker inflate 1 APE into 268 million and bridge out about 138 million real APE worth $9.87 million. The chain is paused, circulation now exceeds the 1 billion cap, and APE fell about 18%.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "CFTC proposes retail investor protections for prediction markets",
+      "summary": "According to a CoinDesk headline, the CFTC has proposed new protections for retail investors as it embraces prediction markets.",
+      "links": [
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets"
+        }
+      ]
+    }
+  ]
+}
