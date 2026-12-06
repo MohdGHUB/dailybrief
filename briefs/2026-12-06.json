@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T12:25:07+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "2027-2028 budget keeps BD780m a year in subsidies and the BD80 retiree allowance",
+      "summary": "The proposed two-year state budget sets aside more than BD780 million a year for direct subsidies, keeps public service spending and the BD80 cost-of-living allowance for retirees unchanged, and prioritises housing, roads, health and education. Parliament is due to debate and vote on it on Tuesday.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414913"
+        },
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414912"
+        }
+      ]
+    },
+    {
+      "title": "Parliament to debate BD193m financing for Salman Industrial City and a key road corridor",
+      "summary": "Two financing agreements worth a combined $510.79 million (BD193 million), covering an expansion of Salman Industrial City and an overhaul of the busy route from Shaikh Khalifa Bin Salman Highway towards King Faisal Highway, go before MPs on Tuesday.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414916"
+        }
+      ]
+    },
+    {
+      "title": "Non-oil sectors made up 90.1% of Bahrain's GDP in early 2026",
+      "summary": "Official figures show the non-oil economy accounted for 90.1% of gross domestic product in the first quarter of 2026, which the government presents as a sign of resilience during the regional crisis.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414910"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain-listed companies' third-quarter profits fall 31.3%",
+      "summary": "Combined net profit of companies listed in Bahrain dropped 31.3% year on year to $365.8 million in the third quarter, adding to a weak stretch for the local stock market.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414480"
+        }
+      ]
+    },
+    {
+      "title": "Shops could face BD3,000 fines for selling tobacco to under-18s",
+      "summary": "Proposed amendments to the anti-smoking law, due before Parliament, would raise fines for selling or giving tobacco to anyone under 18 to as much as BD3,000, and repeat offenders could see their businesses closed permanently.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414915"
+        }
+      ]
+    },
+    {
+      "title": "MPs propose a sovereign financing alliance to build new Hidd industries",
+      "summary": "Five MPs want the Future Generations Reserve Fund, pension funds and the Sunni and Jaffari endowments to jointly finance large car, pharmaceutical and food factories plus a national gold and silver refinery, to turn Bahrain into an industrial exporter.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414966"
+        }
+      ]
+    },
+    {
+      "title": "BD2 million set aside for next year's parliamentary elections",
+      "summary": "The 2027 budget includes BD2 million for Parliament's Election Executive Committee, with nothing for 2028, as the one-year extension of the current legislative term ends in December 2027.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414914"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "OpenAI and Anthropic confirm cryptography weaknesses as bitcoin drops to $41,328",
+      "summary": "In a joint statement the two AI firms said their models found long-standing mathematical weaknesses in some internet cryptography, reported to the US government, that pose no immediate public threat, and backed a faster move to post-quantum standards. Bitcoin fell as low as $41,328 on Saturday, from above $59,000 before the warning.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+        }
+      ]
+    },
+    {
+      "title": "Trump Media sends $25M to meet a margin call on its bitcoin-backed loan",
+      "summary": "Reuters reports Trump Media transferred $25 million to Blockchain.com after a margin call on its $200 million loan, drawn on 30 November alongside $250 million from Coinbase Credit to retire $883.5 million of convertible notes. Bitcoin had fallen more than 20% month to date.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+        }
+      ]
+    },
+    {
+      "title": "Metaplanet drops its 100,000 BTC goal and may sell about 15% of its bitcoin",
+      "summary": "The Japanese bitcoin treasury firm scrapped its year-end target and its 2027 deadline, citing volatility, and may sell coins in stages to fund share buybacks. Its 44,000 BTC were worth about $2.3 billion, roughly $1.6 billion below cost, and its shares fell 12.5% on Friday.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Nearly 17-year-old bitcoin starts moving to quantum-safer addresses",
+      "summary": "At least 2,900 BTC, worth about $150 million, moved from 58 pre-2011 addresses within a day of the NSA warning, the largest such movement in at least two years per Chainalysis. The coins went from outputs with exposed public keys to hash-protected ones, reducing quantum exposure.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+        }
+      ]
+    },
+    {
+      "title": "CFTC adopts a public-interest test for prediction market contracts",
+      "summary": "The CFTC approved a final rule for reviewing event contracts tied to terrorism, war, gaming or unlawful activity, including some sports contracts, weighing hedging value against manipulation risk. Reviews must start within 10 days of listing and run 90 days. The rule takes effect 60 days after publication.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651"
+        }
+      ]
+    },
+    {
+      "title": "FinCEN pushes back its MEXC transfer ban to 9 January",
+      "summary": "The US Treasury unit delayed by 30 days an order barring US institutions from processing certain transfers involving exchange MEXC, which it accuses of handling at least $16 billion linked to sanctions evasion and cybercrime. MEXC says services remain open while it seeks a resolution.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
