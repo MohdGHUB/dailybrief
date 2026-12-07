@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T10:02:53+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Shura shelves three bills to raise marriage grants for pensioners' widows",
+      "summary": "The Shura Council opposed three proposed amendments to the Social Insurance, Military Pension and Civil Service Pension laws that would have raised marriage grants for widows of deceased pensioners, warning that extra benefits must not add pressure to already strained pension funds.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415038"
+        }
+      ]
+    },
+    {
+      "title": "1,291 Bahrainis lost private sector jobs in 2025, labour ministry says",
+      "summary": "Labour Minister Yousif Khalaf told MPs that sales and trade, manufacturing, and information and communications saw the most job losses among citizens last year, as the ministry steps up efforts to place Bahrainis in work.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415039"
+        }
+      ]
+    },
+    {
+      "title": "Government Programme 89% complete at end of third quarter",
+      "summary": "Deputy Prime Minister Shaikh Khalid bin Abdulla Al Khalifa said in a written reply to an MP that the Government Programme had reached an overall completion rate of 89% by the end of the third quarter of 2026.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415067"
+        }
+      ]
+    },
+    {
+      "title": "No visiting doctor referred for discipline since 2022, Health Minister says",
+      "summary": "Health Minister Dr Jalila Al Sayyed said no visiting consultant was referred to the medical disciplinary committee between 2022 and 2026. Every doctor referred in that period held a permanent NHRA licence, which she cited as evidence of strict safeguards on visiting surgeons.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415041"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain Bourse falls for a fifth straight month in November",
+      "summary": "The Bahrain Bourse All Share Index dropped 1.7% in November 2026 to close at 1,799, its fifth monthly decline in a row, extending a weak run for local equities.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414716"
+        }
+      ]
+    },
+    {
+      "title": "NBB names Isa Hasan Maseeh group CEO from January",
+      "summary": "National Bank of Bahrain appointed veteran banker Isa Hasan Maseeh as group chief executive from 1 January 2027, tasked with leading national and regional expansion with a focus on digital transformation and Bahraini talent.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414674"
+        }
+      ]
+    },
+    {
+      "title": "Saudi-owned Astron Healthcare opens surgical consumables plant in Ras Zuwayed",
+      "summary": "Eram Holdings launched Astron Healthcare's factory for GCC-made surgical consumables, including surgical packs and drapes, at the Ras Zuwayed Industrial Area, aiming to strengthen regional medical supply chains.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1414585"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Ethereum Foundation says BN254 curve is insecure, urges Tornado Cash withdrawals",
+      "summary": "EF researchers said the BN254 curve, used to verify zero-knowledge proofs in Tornado Cash ($480 million locked) and other privacy protocols, should be treated as insecure even against ordinary computers, as forged proofs could drain funds. Vitalik Buterin said no new attack is known, and some cryptographers dispute the estimates.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
+        }
+      ]
+    },
+    {
+      "title": "NSA weighs limits on AI-powered cryptography research, Reuters reports",
+      "summary": "The agency is considering security clearances for sensitive cryptography work, limits on commercial access to some AI capabilities, and early disclosure of code-breaking finds to the NSA. Google, OpenAI and Anthropic have reportedly already paused some cryptography research at its request.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+        }
+      ]
+    },
+    {
+      "title": "Spot bitcoin ETFs lose $1.8 billion in one week",
+      "summary": "The Block reports US spot bitcoin ETFs saw $1.8 billion of outflows last week, the second-largest weekly outflow on record.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+        }
+      ]
+    },
+    {
+      "title": "Kraken parent Payward wins conditional OCC nod for a national trust bank",
+      "summary": "The US Office of the Comptroller of the Currency conditionally approved Payward National Trust Company, which would offer federally supervised custody and trust services for digital assets. Payward averaged $43 billion in assets across 7.1 million funded accounts in the third quarter.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
+        }
+      ]
+    },
+    {
+      "title": "Binance moves cold wallets to fresh addresses in post-quantum upgrade",
+      "summary": "Binance is migrating cold-wallet holdings to unused addresses with no public-key history, will update its proof of reserves afterwards, and pledged at least $10 million for Bitcoin and Ethereum security work. Customers need not act, and Binance says there is no public evidence quantum computers can break major chains.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Fidelity files for NEAR and Hyperliquid ETFs",
+      "summary": "The Block reports Fidelity has filed to launch exchange-traded funds tracking the NEAR and Hyperliquid tokens.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+        }
+      ]
+    }
+  ]
+}
