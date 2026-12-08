@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:02:51+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Bahrain paid fishermen about BD 8 million after bottom trawling ban",
+      "summary": "Oil and Environment Minister Dr Mohammed bin Daina told MPs that 200 of 206 shrimp licence holders gave up their licences for compensation totalling around BD 8 million, and two switched to other fishing, but marine stocks have not yet fully recovered.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415167"
+        }
+      ]
+    },
+    {
+      "title": "Sumou Bay buyers still waiting for auction proceeds a year on",
+      "summary": "More than 200 of the 400 buyers in the stalled Sumou Bay project, formerly Marina West, many of them expatriates from 30 countries, have written to the Settlement Committee asking how proceeds of the BD 19.8 million auction held on 25 November 2025 will be shared out.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415169"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain banks keep highest net interest margins in the GCC",
+      "summary": "A Kamco Invest report says Bahraini banks led the region with net interest margins of 3.05% in the third quarter of 2026, while domestic credit growth slowed and shifted towards household and personal borrowing.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415176"
+        }
+      ]
+    },
+    {
+      "title": "BenefitPay app now lets investors subscribe to IPOs",
+      "summary": "Benefit has launched an electronic IPO subscription service inside the BenefitPay app, built with Bahrain Clear, the Bahrain Bourse subsidiary, so retail investors can apply for new share offerings from their phones.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415179"
+        }
+      ]
+    },
+    {
+      "title": "Two held over fake National Day reward messages",
+      "summary": "The Public Prosecution has detained two Asian men suspected of sending messages with fake links that promised cash rewards for National Day in order to steal recipients' personal details. Residents should treat similar messages with caution.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415172"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain and Greece sign agreements on trade, defence and tourism",
+      "summary": "During Greek Prime Minister Kyriakos Mitsotakis's visit, the two countries signed several agreements and memoranda, including on export promotion, military co-operation, tourism and sports, in the presence of HRH Prince Salman.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415173"
+        }
+      ]
+    },
+    {
+      "title": "Muharraq named Arab Tourism Capital for 2028",
+      "summary": "The Arab Ministerial Council for Tourism, meeting in Egypt under Bahrain's chairmanship, chose Muharraq as Arab Tourism Capital for 2028, recognising the city's heritage and the kingdom's tourism assets.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415160"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Bitcoin developers propose cryptography overhaul, backed by BlackRock and Fidelity",
+      "summary": "Ten developers proposed new P-521 and hash-based SHRINCS signatures with a tripwire to disable P-521 if broken, as AI cryptanalysis erodes trust in Bitcoin's current curve. A consortium including BlackRock, Fidelity, Coinbase and Strategy pledged funding and testing. Draft proposals are targeted for end of January 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Tornado Cash loses $44 million in withdrawals after BN254 warning",
+      "summary": "Users pulled a net $44 million from Tornado Cash since Sunday, leaving about $420 million, after the Ethereum Foundation said its BN254 curve is no longer secure. Chainalysis calls it the biggest outflow since 2022 sanctions, and the immutable contracts cannot be upgraded.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "NYT reports Anthropic and OpenAI found a serious weakness in elliptic-curve cryptography",
+      "summary": "The Block, citing the New York Times, reports that Anthropic and OpenAI have discovered what is described as a serious weakness in elliptic-curve cryptography.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+        }
+      ]
+    },
+    {
+      "title": "ICE will accept USDC as collateral for crypto futures from 21 December",
+      "summary": "ICE Futures US, run by the NYSE's parent, self-certified a rule letting members post Circle's USDC as margin for digital asset futures, with a 2% haircut and regulated custody, enabling near real-time margin calls outside banking hours.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "UK extends digital securities sandbox to 2032 under Project Athena",
+      "summary": "The UK Treasury's plan lets firms move tokenized securities beyond trials, with live Bank of England transactions sooner in 2027, digital records replacing paper share certificates from December 2027, and a permanent framework targeted by mid-2028.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Strategy buys 500 more bitcoin as unrealised losses reach $24 billion",
+      "summary": "Strategy paid $24.1 million at about $48,270 per coin, lifting holdings to 853,000 BTC bought at an average $75,409. Most of the $319.7 million it raised from stock sales went on buying back preferred shares, and its common stock fell about 21% last week.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+        }
+      ]
+    }
+  ]
+}
