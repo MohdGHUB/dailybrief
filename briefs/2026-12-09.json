@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T10:01:49+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Parliament approves BD 9.074 billion budget for 2027 and 2028",
+      "summary": "MPs gave overwhelming approval to the two-year state budget. The government pledged to protect citizens' living standards and keep development projects going despite what it called exceptional regional circumstances.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415253"
+        }
+      ]
+    },
+    {
+      "title": "MPs propose a Friday to Sunday three-day weekend",
+      "summary": "A proposal led by services committee chairman Dr Mohammed Al Olaiwi would make Friday, Saturday and Sunday official days off, to support family life and productivity and align Bahrain's week with global business. Parliament's legislative committee has recommended it for approval.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415306"
+        }
+      ]
+    },
+    {
+      "title": "Islamic Development Bank financing approved for industry and traffic projects",
+      "summary": "Parliament approved IsDB financing agreements for two major projects, one to expand the country's industrial capacity and one to ease congestion on one of Manama's busiest traffic corridors.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415305"
+        }
+      ]
+    },
+    {
+      "title": "Shops selling tobacco to minors could face fines up to BD 3,000",
+      "summary": "Parliament unanimously backed amendments under which repeat offenders selling tobacco to under-18s could be closed permanently and fined up to BD 3,000, with temporary closure mandatory on a first conviction. MPs cited rising e-sheesha use among schoolchildren.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415303"
+        }
+      ]
+    },
+    {
+      "title": "Shura and Chamber revive committee on bounced cheques and health insurance",
+      "summary": "The Shura Council and Bahrain Chamber restarted a joint committee to review bounced cheques legislation and how the new health insurance system is affecting companies, with its first session co-chaired by Jamal Fakhro and Nabeel Kanoo.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415299"
+        }
+      ]
+    },
+    {
+      "title": "Labour minister defends unemployment figures after MPs question them",
+      "summary": "Minister Yousif Khalaf said the jobless rate is calculated automatically by an electronic system linking four government agencies, following international standards, after MPs raised concerns about the accuracy and transparency of the data.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415304"
+        }
+      ]
+    },
+    {
+      "title": "Roadworks and diversions around Bahrain airport start today",
+      "summary": "Road development works and traffic diversions around Bahrain International Airport began at 5am on 9 December. Travellers are advised to allow extra time and check live traffic before setting off.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415271"
+        }
+      ]
+    },
+    {
+      "title": "Government offices to close on 16 and 17 December for National Day",
+      "summary": "A circular from HRH Prince Salman, Crown Prince and Prime Minister, confirms ministries and public institutions will be closed on 16 and 17 December for National Day and the anniversary of HM King Hamad's accession.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415264"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "SEC proposes letting broker-dealers hold crypto and securities in one entity",
+      "summary": "The proposed rules would let a single registered broker-dealer custody securities, tokenized securities and non-security crypto, with reserve, record-keeping and capital requirements. GENIUS Act stablecoins would get a 2% capital deduction. A 60-day comment period follows publication.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551"
+        }
+      ]
+    },
+    {
+      "title": "US Labor Department finalises rule opening a path for crypto in 401(k)s",
+      "summary": "The final rule gives plan fiduciaries a safe harbor process for choosing alternative investments, including digital assets, but does not require employers to offer them. It takes effect 65 days after publication; 401(k) plans held $10.8 trillion at end of June 2026.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin holds near $47,000 ahead of the Fed rate decision",
+      "summary": "Bitcoin traded between $46,500 and $48,200 after Saturday's drop to $40,800, its lowest since January 2024. Markets expect a 25 basis point Fed hike on Wednesday, and Talos warned thin liquidity could amplify moves. US spot Bitcoin ETFs took in $214 million on Monday.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "GameStop sells all its bitcoin at a loss",
+      "summary": "GameStop's Q3 filing shows it sold about 3,858 BTC for $328.7 million, around $85,200 per coin and nearly 20% below its purchase price, and delivered 863.6 BTC to settle covered calls, leaving no digital assets at 31 October 2026.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
+        }
+      ]
+    },
+    {
+      "title": "EU proposes banning transactions with KuCoin in new Russia sanctions",
+      "summary": "A draft of the EU's 22nd sanctions package names KuCoin among 17 firms said to undermine Russia sanctions; member states must agree unanimously. Separately, Austria's regulator ordered KuCoin's MiCA-licensed EU entity to halt operations, which the firm is appealing.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic bars its top AI models from cryptography-breaking research",
+      "summary": "New safeguards on Anthropic's three most advanced models block help developing new attacks on widely used cryptography, including post-quantum schemes, for all users. Defensive work such as auditing code is still allowed, and OpenAI signalled similar limits.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+        }
+      ]
+    }
+  ]
+}
