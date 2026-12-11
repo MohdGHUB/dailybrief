@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T14:38:49+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Shura Council to vote Sunday on BD 9.074 billion budget for 2027 and 2028",
+      "summary": "The proposed two-year state budget of BD 9.074 billion goes to a key Shura Council vote on Sunday, after debate in committee. Its approval sets government spending for the next two years.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415525"
+        }
+      ]
+    },
+    {
+      "title": "Employers pay BD 90 a year per expat worker under new health insurance scheme",
+      "summary": "Health Minister Dr Jalila Al Sayyed said the national health insurance programme for expatriates, which began its first phase on October 31, is being rolled out gradually. It covers private sector expat workers and dependants, enrolled automatically when work and residency permits are issued or renewed.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415526"
+        }
+      ]
+    },
+    {
+      "title": "Unlicensed street vendors face penalties from January 1",
+      "summary": "Vendors have until December 31 to get licences, after which municipal authorities and several government agencies will start a joint enforcement campaign, citing public health risks, blocked roads and unfair competition with licensed shops.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415522"
+        }
+      ]
+    },
+    {
+      "title": "MPs propose jobless pay for Bahrainis who quit after two months unpaid",
+      "summary": "A proposed change to the unemployment insurance law, led by MP Jalal Kadhem Al Mahfoodh, would let Bahraini workers who resign after two consecutive months without wages claim unemployment compensation, so they are not penalised for employers' failure to pay.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415528"
+        }
+      ]
+    },
+    {
+      "title": "Over 12,000 convicts reintegrated through alternative sentencing",
+      "summary": "Bahrain's alternative sentencing system has rehabilitated and returned more than 12,000 convicts to society, including 467 people in the Open Prisons Programme, with officials saying it has also helped stabilise more than 12,000 families.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415550"
+        }
+      ]
+    },
+    {
+      "title": "Water-saving project cuts use by 155 million litres in first phase",
+      "summary": "UN-Habitat, Nestle Waters Bahrain and the Electricity and Water Authority said the first phase of a joint project to reduce water wastage and encourage responsible use has saved more than 155 million litres.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415523"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain Bourse approves 2027 budget and pushes market development plan",
+      "summary": "The exchange's board, chaired by Yusef Al Yusef, approved its consolidated 2027 budget and stressed progress on 'Elevate', its three-year Capital Market Development Plan, after reviewing operations up to November 2026.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415535"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Bitcoin falls to about $47,000 as US inflation holds at 3.7%",
+      "summary": "Bitcoin dropped about 6.5% on Thursday after November CPI came in at 3.7% a year, a day after the Fed hiked rates to 4% to 4.25% and signalled more hikes in 2027. BTC is down over 46% this year and total crypto market value fell about 31% in a month to $1.73 trillion.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Ledger owners told to update Bitcoin app after Taproot wallets drained",
+      "summary": "Several users reported Bitcoin stolen from Taproot (bc1p) addresses on Ledger devices. Developers traced it to how older versions of Ledger's Bitcoin app sign Taproot transactions, which can leak the private key after repeated use. Version 2.6.0 fixes it; users are advised to update, then move funds to a new seed.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668"
+        }
+      ]
+    },
+    {
+      "title": "US regulators rush out crypto rules, FDIC finalises GENIUS Act stablecoin rule",
+      "summary": "The FDIC approved its final rule for stablecoin issuers it oversees ahead of the GENIUS Act taking effect on 18 January 2027. It follows a Labor Department rule easing crypto in 401(k) plans and an SEC custody proposal, as agencies move before Democrats take control of Congress in January.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+        }
+      ]
+    },
+    {
+      "title": "Washington judge rules Coinbase staking is not a security",
+      "summary": "A state administrative judge sided with Coinbase in a case dating from June 2023, setting aside a proposed $4 million fine and cease-and-desist order, citing recent SEC guidance on staking. The ruling is not final; either side has 20 days to seek review.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+        }
+      ]
+    },
+    {
+      "title": "EU agrees legal framework for the digital euro",
+      "summary": "The EU Council and Parliament reached a provisional deal: shops get 18 months after launch to accept the digital euro, the ECB sets holding limits under a Council ceiling (Lagarde suggested about 3,000 euros), and merchant fees are capped. Formal approval is still needed, with a pilot planned for late 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Nasdaq plans tokenized stock trading venue for Q2 2027",
+      "summary": "Nasdaq will launch Latitude ATS for issuer-approved tokenized shares, subject to regulatory approval, with BNY and Kraken parent Payward as initial settlement partners. It aims for same-day settlement as US exchanges race into a tokenized stock market that grew about 637% in a year to $5 billion.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
