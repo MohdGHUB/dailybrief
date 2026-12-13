@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T12:37:39+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Parliament to debate 10% corporate income tax on Tuesday",
+      "summary": "The financial and economic affairs committee unanimously backed the corporate income tax bill in principle after nearly a year of review. The 10% tax on qualifying business income is expected to raise BD 120 million to BD 130 million a year, according to the National Bureau for Revenue.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415638"
+        }
+      ]
+    },
+    {
+      "title": "Corporate tax evaders could face up to five years in jail under draft law",
+      "summary": "The proposed Corporate Income Tax Law sets jail terms of up to five years, fines of up to three times the tax due and double penalties for repeat offenders. The National Bureau for Revenue would also be able to fine, seize assets in some cases and close businesses that break the law.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415642"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain studies insulin factory with Russia's Ural Group",
+      "summary": "Russian officials said a plan is being studied to build an insulin plant in Bahrain with Ural Group to supply Gulf markets. The wider plan also covers pilot projects and investment partnerships in pharmaceuticals, food, technology and medical tourism.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415741"
+        }
+      ]
+    },
+    {
+      "title": "Central Bank of Bahrain partners with ARRAY on AI tools for supervision",
+      "summary": "The CBB signed an MoU with ARRAY Innovation, a Mumtalakat portfolio company, to build AI-powered supervisory technology. The aim is faster access to and analysis of supervisory data and AI-based risk monitoring of regulated firms.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415738"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain ranks 35th of 193 countries in UN Human Development Report",
+      "summary": "The kingdom moved up in the UNDP's 2026 Human Development Report, placing 35th worldwide and third among Gulf and Arab countries.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415732"
+        }
+      ]
+    },
+    {
+      "title": "Filming or posting people at events without consent may bring legal action",
+      "summary": "The General Directorate of Anti-Corruption and Economic and Electronic Security warned that photographing or filming people at events, or sharing their images online, without their consent can breach their privacy and expose offenders to legal accountability.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415684"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Bitcoin hovers near $45,000 as ETFs end six-week outflow streak",
+      "summary": "BTC dipped to $45,620 on Friday before recovering most losses, still below its $51,419 realised price, with markets pricing a 73.5% chance of another Fed hike in January. Spot Bitcoin ETFs took in $571 million for the week, their first weekly inflow in seven weeks.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+        }
+      ]
+    },
+    {
+      "title": "Solana protocol Hylo loses $9.86 million in exploit, offers 10% bounty",
+      "summary": "An attacker used 11 flash-loan transactions in 12 seconds to exploit a gap between hyloSOL's live and stored exchange rates, draining about $9.86 million from the hyUSD earn pool and netting an estimated $5.19 million. Hylo offered a 10% bounty if 90% is returned within 48 hours.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+        }
+      ]
+    },
+    {
+      "title": "Ledger flaw extends to seven more apps beyond Bitcoin",
+      "summary": "Ledger patched Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps after tracing the key-leak bug to biased random values in its SDK. Galaxy Research linked 22 drained Taproot addresses, 1.1 BTC in total, to the flaw. Users should update and move funds if they reused an address.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Ethereum drops non-critical upgrades to speed up quantum-safe consensus",
+      "summary": "Vitalik Buterin said non-critical proposals are being cut from the Hegota upgrade. A plan called PQ-Orbit would have large validators vote every epoch and raise the maximum stake per validator to 8,192 ETH, targeting Q1 2027, at the cost of finality resting on fewer validators.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
+        }
+      ]
+    },
+    {
+      "title": "Goldman Sachs withdraws planned Bitcoin income ETF",
+      "summary": "Goldman pulled its Bitcoin Premium Income ETF filing a day before it would have taken effect, eight days after closing its up to $2.25 billion NEOS acquisition. NEOS's Bitcoin income funds have lost about 40% of their assets since late October as Bitcoin fell 39%.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+        }
+      ]
+    },
+    {
+      "title": "US lawmaker seeks to overturn CFTC prediction market rule",
+      "summary": "Nevada Democrat Dina Titus filed a Congressional Review Act resolution to scrap the CFTC's event contracts rule, due to take effect on 8 February 2027, saying it lets prediction markets bypass state and tribal gambling laws. It needs both chambers and the president's signature to succeed.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
