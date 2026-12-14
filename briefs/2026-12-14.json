@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:02:12+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Shura Council unanimously approves BD 9.074 billion budget for 2027-28",
+      "summary": "All 38 Shura members present backed the two-year state budget. Finance Minister Shaikh Salman bin Khalifa Al Khalifa said protecting Bahrain, sustaining development and safeguarding citizens' interests remain the government's priorities despite exceptional regional challenges.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415808"
+        },
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415823"
+        }
+      ]
+    },
+    {
+      "title": "Marina West creditors to get proportional payouts under stalled-projects ruling",
+      "summary": "The Committee for the Settlement of Stalled Real Estate Development Projects ruled on which claims it recognises against the long-stalled Marina West project, now Sumou Bay. Creditors with recognised claims will receive a proportional share of the proceeds, per the Official Gazette of 10 December 2026.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415806"
+        }
+      ]
+    },
+    {
+      "title": "EWA finds leaks in 78% of homes inspected in water-saving drive",
+      "summary": "Phase one of the Electricity and Water Authority's Water Stewardship Campaign, run from January 2025 to early this month with UN-Habitat, found that about 78% of inspected homes had a water leak needing repair. Results were presented at a conference in Manama.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415805"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain banks to launch AI accelerator for the financial sector in 2027",
+      "summary": "The Bahrain Association of Banks announced the Bahrain Financial and Banking Services AI Accelerator to speed up AI adoption across the kingdom's financial sector. It will start operating in 2027 and be led by the association's member banks.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415815"
+        }
+      ]
+    },
+    {
+      "title": "Foreign Minister calls trade and security the pillars of Gulf-EU ties",
+      "summary": "Dr Abdullatif Al Zayani, co-chairing a meeting with EU foreign policy chief Kaja Kallas, said trade and security are inseparable and rest on freedom of navigation. He urged all European countries to join the UN Group of Friends of Freedom of Navigation.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415841"
+        }
+      ]
+    },
+    {
+      "title": "Gulf Air sets out long-term fleet modernisation plan",
+      "summary": "Chief executive Martin Gauss told the CAPA Airline Leader Summit in Milan that the national carrier will keep investing in a modern, flexible fleet to support network expansion and strengthen Bahrain's air links over the next decade.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415814"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Holders moved $30 billion of Bitcoin out of quantum-vulnerable addresses in a week",
+      "summary": "Chainalysis counted over 610,000 transactions from 3 to 10 December after an NSA warning on quantum-resistant security, cutting the share of BTC in exposed addresses from 35.9% to 33%. Nearly $1 billion came from wallets dormant over a decade. Coinbase aims to upgrade its cold storage by 19 January 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin ends nine-week losing streak with a weekly gain",
+      "summary": "BTC closed the week at $47,587, up from $46,409, its first weekly gain since early October after a 46% slide driven by Fed rate hikes, an AI stock sell-off and quantum fears. The only similar streak, in 2022, was followed by a further 40% drop.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Sanctioned Russian firm A7 reportedly swapped cash for USDT in $10 billion scheme",
+      "summary": "According to a Financial Times report cited by The Block, sanctioned Russian company A7 exchanged Moscow cash for Tether's USDT in a scheme worth about $10 billion.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+        }
+      ]
+    },
+    {
+      "title": "ECB plans a quantum-safe digital euro that can swap its cryptography",
+      "summary": "ECB board member Piero Cipollone said the digital euro will be quantum-safe from launch and may be built so its encryption can be changed quickly as AI makes breaks more frequent. EU lawmakers have provisionally agreed its legal framework, with a 12-month pilot planned from late 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "First 3x leveraged Bitcoin ETF falls 16.5% on debut",
+      "summary": "Volatility Shares launched 3x Bitcoin and Ether funds in the US, structured as commodity pools to get past the 2x limit for regular ETFs. The Bitcoin fund fell 16.5% on day one, and a 33% move in the benchmark could wipe out an investment in a single day.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria's SEC grants first full crypto exchange registrations",
+      "summary": "Blockchain.com, Luno and Quidax are the first exchanges to win full registration from Nigeria's Securities and Exchange Commission, more than two years after its sandbox programme began in June 2024. As recently as October no operator had been fully registered.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
