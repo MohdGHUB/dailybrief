@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T15:01:29+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Crown Prince orders over 6,000 housing services for National Day",
+      "summary": "At the weekly Cabinet meeting, Prince Salman directed more than 6,000 housing services across all governorates, in line with the King's call to speed up delivery of 50,000 new homes. The Housing and Urban Planning Ministry was tasked with the steps to reach that target.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415935"
+        },
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415888"
+        }
+      ]
+    },
+    {
+      "title": "Mumtalakat companies to create 1,200 jobs for Bahrainis by end of 2027",
+      "summary": "The sovereign wealth fund said its portfolio companies will offer 1,200 new vacancies through the National Employment Platform by the end of 2027, following the Crown Prince's directive to widen job opportunities for citizens.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415934"
+        }
+      ]
+    },
+    {
+      "title": "Three global Islamic finance bodies sign cooperation pact in Manama",
+      "summary": "The heads of IFSB, AAOIFI and CIBAFI signed a joint declaration to coordinate standard-setting as the Islamic finance industry heads past $5 trillion in assets. The signing in Manama underlines Bahrain's role as a hub for the sector's rule makers.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415543"
+        }
+      ]
+    },
+    {
+      "title": "AAOIFI chairman urges Islamic finance to keep risk sharing at its core",
+      "summary": "Opening AAOIFI's 21st annual Islamic banking conference in Manama, board chairman Shaikh Ebrahim bin Khalifa Al Khalifa warned against chasing commercial competitiveness at the cost of Sharia principles, saying finance must deliver both prosperity and resilience to shocks.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415916"
+        }
+      ]
+    },
+    {
+      "title": "Two expats on trial for forging a letter to register a rival company",
+      "summary": "Two Bangladeshi business partners face the High Criminal Court, accused of submitting a forged no-objection letter to the Sijilat commercial registration portal to set up their own firm and take a key client from their employer.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415908"
+        }
+      ]
+    },
+    {
+      "title": "EDB, CBB and PM's Office chiefs tour Citi's Bahrain tech hub",
+      "summary": "EDB chief executive Noor Al Khulaif, CBB Governor Khalid Humaidan and PMO director general Hamad Al Mahmeed visited Citi Bahrain's Global Technology Hub to review its growing digital operations and local talent, which support the bank's global business lines from Bahrain.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415918"
+        }
+      ]
+    },
+    {
+      "title": "Free National Day fireworks at Bahrain International Circuit on Wednesday",
+      "summary": "BIC will hold a fireworks display over Sakhir on Wednesday night at 7pm to mark National Day and the King's accession anniversary, as part of the Celebrate Bahrain festival. Entry to the circuit is free.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415965"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Bitcoin drops below $45,000 as tech stock sell-off spreads to Asia",
+      "summary": "BTC traded near $44,111, down 7.5% in 24 hours and over 13% from last week's $50,833 high, after worries about AI data centre financing hit Nvidia and the Nasdaq. A 21-month high in the dollar after the Fed's rate hike added pressure, with analysts eyeing $40,000 as support.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+        }
+      ]
+    },
+    {
+      "title": "Crypto theft hits record $9.6 billion in 2026, says CertiK",
+      "summary": "Losses rose 149% from 2025, driven by the $6.4 billion Binance hack the FBI tied to North Korea. CertiK logged 850 incidents to 14 December, and wallet compromises jumped from 12 to 87. About $3.41 billion was frozen or returned, leaving adjusted losses of $6.2 billion.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "US OCC opens stablecoin licensing ahead of GENIUS Act start on 18 January",
+      "summary": "The banking regulator is taking applications from payment stablecoin issuers and offering existing ones waivers of up to a year if a substantially complete application is under review. With no automatic grace period, issuers without approval or a waiver may have to stop issuing in the US.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+        }
+      ]
+    },
+    {
+      "title": "24 US states sue to block the CFTC's prediction market rule",
+      "summary": "A bipartisan coalition co-led by New York's attorney general filed suit in Ohio to stop the rule taking effect on 8 February 2027, arguing sports contracts are gambling, not swaps, and that a lone commissioner lacked a quorum to approve it.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Etherscan discloses server breach tied to two Microsoft flaws",
+      "summary": "The Ethereum explorer said attackers exploited two newly found Microsoft web server vulnerabilities on some servers. It is patching and rotating keys and warned of phishing. It has not said whether user data such as emails and search logs, which could link identities to addresses, was taken.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127"
+        }
+      ]
+    },
+    {
+      "title": "Euroclear and Banque de France launch tokenised commercial paper",
+      "summary": "First issues are due this week, with eight issuers including Credit Agricole and Bpifrance, in a market of about 300 billion euros ($322 billion). The platform links to the Eurosystem's Pontes settlement system, and the Banque de France aims to move the whole market onto it by 2028.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
