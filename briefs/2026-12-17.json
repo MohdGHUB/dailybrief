@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T12:27:48+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "King pardons 360 inmates to mark National Day",
+      "summary": "A royal decree grants a special pardon and release to 360 inmates for National Day and the 27th anniversary of King Hamad's accession. It covers people convicted of various offences who have served part of their sentences, as well as those serving alternative sentences.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416032"
+        }
+      ]
+    },
+    {
+      "title": "Central Bank of Bahrain signs deal to build AI supervision tools",
+      "summary": "The CBB signed an MoU with ARRAY Innovation, a Mumtalakat portfolio company, to develop AI-powered supervisory technology. The aim is faster access to and analysis of supervisory data and AI-based risk monitoring of the institutions it regulates.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415738"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain Association of Banks launches AI accelerator for the sector",
+      "summary": "BAB announced the Bahrain Financial and Banking Services AI Accelerator to drive AI adoption across the kingdom's financial sector. It will start operating in 2027 and be led by the association's member banks.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415815"
+        }
+      ]
+    },
+    {
+      "title": "Insulin factory with Russia's Ural Group under study for Bahrain",
+      "summary": "Russian officials said a plan is being studied to build an insulin plant in Bahrain with Ural Group to supply Gulf markets. The wider plan also covers pilot ventures and investment partnerships in pharmaceuticals, food, technology and medical tourism.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415741"
+        }
+      ]
+    },
+    {
+      "title": "Gulf Air chief outlines long-term fleet modernisation plan",
+      "summary": "Speaking at the CAPA Airline Leader Summit in Milan, Gulf Air CEO Martin Gauss said investing in a modern, flexible fleet is key to expanding the network and strengthening Bahrain's air connectivity over the next decade.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415814"
+        }
+      ]
+    },
+    {
+      "title": "Muharraq council backs moving Arad sewage pump room away from homes",
+      "summary": "After years of complaints from Arad residents about smells and noise, the Muharraq Municipal Council unanimously approved an urgent proposal to remove a sewage pump control room in Block 241 and relocate it away from houses.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416089"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain Bourse board approves 2027 budget",
+      "summary": "The exchange's board approved its consolidated 2027 budget and stressed pushing ahead with 'Elevate', its three-year capital market development plan, after reviewing operational progress to November 2026.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1415535"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Bitcoin back above $45,000 after hitting lowest level since early 2024",
+      "summary": "BTC fell to $42,516 on Wednesday, down over 51% this year, as US spot Bitcoin ETFs lost more than $1 billion over five sessions. It recovered to about $45,157 on Thursday as chip stocks rallied on US-China talks, though sentiment stays in extreme fear ahead of ECB and Bank of Japan rate decisions.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "SEC staff say some DeFi lending pools need no securities registration",
+      "summary": "The SEC's Corporation Finance division said permissionless lending of non-security crypto through smart contracts is not a securities offering if no party can materially affect lenders' returns. Pools where admins can change rates or collateral rules are judged case by case. DeFi lending holds about $37 billion.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"
+        }
+      ]
+    },
+    {
+      "title": "Ethereum researcher urges Tornado Cash users to withdraw within days",
+      "summary": "Justin Drake said a serious attack on the BN254 curve Tornado Cash uses is plausible, putting its remaining $362 million at risk, and that Ethereum Foundation experts have found an undisclosed, more devastating attack on elliptic curve cryptography. He urged large custodians to move funds from exposed keys.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Bank of England sets final rules for systemic sterling stablecoins",
+      "summary": "Issuers get central bank accounts and liquidity access but face a 40 billion pound ($51.3 billion) cap per coin and must keep at least 30% of reserves unremunerated at the BoE, with up to 70% in short-term gilts. Paying interest on holdings is banned. The rules await secondary legislation.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Robinhood applies for a US national trust bank charter for crypto custody",
+      "summary": "The proposed Robinhood National Trust Bank, based in New York, would offer fiduciary crypto custody and related services. Robinhood follows OKX and MoonPay in seeking OCC charters, and public comments are open until 7 January 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+        }
+      ]
+    },
+    {
+      "title": "Strategy admits it overissued STRC preferred stock in 2026",
+      "summary": "The largest corporate Bitcoin holder raised $7.5 billion from STRC in the first half, then spent about $2.3 billion buying shares back since October. It holds 853,500 BTC, now at least $25.9 billion below cost, and may keep more cash in reserve for downturns.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
