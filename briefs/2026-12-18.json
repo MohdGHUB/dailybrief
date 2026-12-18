@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:52:00+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Shura to debate Bahrain-Switzerland investment protection agreement",
+      "summary": "The Shura Council will debate on Sunday a draft law ratifying an agreement with Switzerland on promoting and mutually protecting investments. The deal aims to encourage cross-border investment and give businesses in both countries more legal confidence.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416163"
+        }
+      ]
+    },
+    {
+      "title": "Shura committee backs letting PM extend municipal councils' terms",
+      "summary": "A Shura committee recommended approving Royal Decree-Law No 39 of 2026, which amends the 2001 Municipalities Law so the Prime Minister can extend the four-year terms of municipal councils and the Capital Trustees Board in exceptional circumstances, to avoid gaps in municipal services.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416164"
+        }
+      ]
+    },
+    {
+      "title": "MPs propose jail for men who disguise as women to enter female-only spaces",
+      "summary": "A Penal Code amendment led by MP Jameel Hassan and four other MPs would set up to one year in jail, a fine of up to BD 1,000, or both, for men who disguise themselves as women to enter women-only places or invade women's privacy. Parliament is due to vote on Tuesday.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416227"
+        }
+      ]
+    },
+    {
+      "title": "MPs seek dedicated Labour Ministry office for jobseekers with disabilities",
+      "summary": "An urgent proposal led by MP Dr Muneer Suroor would create a specialised office at the Labour Ministry to support jobseekers with disabilities, aiming to stop unsuitable job nominations and widen their access to work. It has been referred to committee.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416166"
+        }
+      ]
+    },
+    {
+      "title": "Proposal seeks 25% to 40% Gulf Air discounts for Bahraini students abroad",
+      "summary": "MP Bassema Mubarak and four other MPs submitted a proposal for Bahraini students studying overseas to get 25% to 40% off Gulf Air tickets, to ease costs for families. It will go to committee after the National Day holidays.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416171"
+        }
+      ]
+    },
+    {
+      "title": "Avengers director says Bahrain can become a filmmaking hub",
+      "summary": "After filming Avengers: Doomsday in the kingdom, director Joe Russo praised Bahrain's government support, infrastructure and locations, and urged it to build a lasting film industry that combines international productions, experienced crews and local storytellers.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416200"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Block to pay $964 million over Cash App anti-money laundering failures",
+      "summary": "Block admitted it willfully failed to run an effective AML programme from 2019 to 2023 and agreed to a $200 million criminal penalty and $764.4 million forfeiture under a three-year deferred prosecution deal. Prosecutors said criminals used Cash App Bitcoin to move illicit funds.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
+        }
+      ]
+    },
+    {
+      "title": "EU's 22nd Russia sanctions package targets crypto networks and KuCoin",
+      "summary": "The EU banned transactions with crypto platforms in Kyrgyzstan from 7 January 2027, the first use of its crypto anti-circumvention tool, and targeted operators linked to Russia's A7 network. KuCoin's Peken Global entity was also banned; KuCoin will challenge it and told affected users to withdraw.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
+        }
+      ]
+    },
+    {
+      "title": "Crypto theft doubles to a record $10 billion in 2026, says Chainalysis",
+      "summary": "Suspected North Korean hackers took nearly $8 billion in 41 attacks, 86% of service hack losses, with the $6.4 billion Binance hack about 65% of the total. Chainalysis linked a rise in code exploits to new open-weight AI model releases.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin slips below $45,000 as Bank of Japan lifts rates to 31-year high",
+      "summary": "BTC traded near $44,806 as US spot Bitcoin ETFs saw a sixth day of outflows, over $1.15 billion since 10 December. Ether rose to $1,431 and retook second place from USDT. The BoJ raised rates to 1.5% a day after the ECB lifted its deposit rate to 2.75%.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Japan's three megabanks reportedly near approval to trade stablecoins",
+      "summary": "Japan's FSA is said to be moving to register Mizuho, SMBC and MUFG for stablecoin trading and custody, the first banks under the 2023 framework. The lenders aim to start commercial transactions with their joint yen stablecoin by March 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin developers revise quantum upgrade plan as 'Waystone'",
+      "summary": "Pieter Wuille published Waystone, dropping the contested Tripwire rule that would have automatically restricted spending if cryptography were broken. It proposes a new P2MR address type letting users choose P-521, quantum-resistant SHRINCS signatures, or both.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+        }
+      ]
+    }
+  ]
+}
