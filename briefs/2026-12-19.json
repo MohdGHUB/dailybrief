@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T14:39:37+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Parliament to debate BD 350 minimum salary for social insurance contributions",
+      "summary": "A decree-law setting a BD 350 wage floor for calculating contributions goes to Parliament on Tuesday, backed unanimously by its services committee, to protect pension funds. Social Insurance Organisation figures show about 326,000 expatriate workers, over 70% of those insured, earn under BD 200 a month.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416262"
+        },
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416237"
+        }
+      ]
+    },
+    {
+      "title": "LMRA rejected more than 46,000 work permit applications in three years",
+      "summary": "The Labour Market Regulatory Authority turned down 18,764 applications in 2023, 14,705 in 2024 and 12,586 in 2025 because employers did not prove a genuine need for overseas workers, according to figures submitted to Parliament.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416238"
+        }
+      ]
+    },
+    {
+      "title": "MPs want expat health insurance fees tied to permit length",
+      "summary": "A proposal from several MPs would link mandatory health insurance for expatriates to the validity of their residence or work permits. Contributions would be proportionate to the permit's duration, instead of a full year's payment regardless of length of stay.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416244"
+        }
+      ]
+    },
+    {
+      "title": "Bill would let royal decrees reassign ministries' legal responsibilities",
+      "summary": "Parliament votes on Tuesday on a government-drafted law allowing ministerial responsibilities to be changed by royal decree rather than by amending each law. It would give the government more flexibility when departments are merged, renamed or have duties transferred.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416240"
+        }
+      ]
+    },
+    {
+      "title": "Court upholds refusal to renew injured pilot's flying licence",
+      "summary": "The High Administrative Court dismissed a civil pilot's case after he was refused a licence renewal following a head injury in a traffic accident. It ruled that Civil Aviation Affairs acted within its powers, relying on specialist medical reports that he did not meet fitness requirements.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416260"
+        }
+      ]
+    },
+    {
+      "title": "Three-term limit proposed for youth and sports organisation boards",
+      "summary": "A proposed amendment led by MP Dr Abdulhakim Al Sheno would limit board members of youth and sports organisations to three consecutive four-year terms, a maximum of 12 years in a row. Parliament is due to debate and vote on it on Tuesday.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416239"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "SEC staff clear the way for Bullish and Equiniti to turn shares into tokens",
+      "summary": "A no-action letter covers a platform that converts shares between brokerage accounts and blockchain form in real time without changing ownership rights. Launch is expected in early 2027. Bullish expects to close its $4.2 billion purchase of Equiniti, which serves nearly 3,000 companies, on 6 January.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
+        }
+      ]
+    },
+    {
+      "title": "Binance blocks transactions with KuCoin Global after EU sanctions",
+      "summary": "Binance stopped processing transfers involving 16 entities hit by the EU's latest Russia sanctions, including KuCoin, Cryptomus and Kyrgyzstan's MBANK. Attempts may trigger compliance reviews and wallet restrictions. Eligible users have limited exceptions until 7 January 2027 to end existing ties.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "France passes 2027 budget without new stablecoin swap tax",
+      "summary": "The budget leaves out a tax on crypto-to-stablecoin swaps, self-custody wallet reporting and a crypto exit tax. It keeps a 10,000 euro fine per request for providers that refuse tax authorities information. A separate bill would revive the swap tax and require reporting of wallets above 50,000 euros.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Circle presses Ethereum to support US-standard quantum-resistant signatures",
+      "summary": "The stablecoin issuer asked Ethereum developers to support ML-DSA-65, citing regulatory compliance and transaction costs. Developers have favoured a different scheme over long-term security concerns, but reopened the question on Thursday as they plan the Hegota upgrade.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159"
+        }
+      ]
+    },
+    {
+      "title": "Texas approves grid fees that could raise costs for Bitcoin miners",
+      "summary": "Transmission fees on the ERCOT grid will be based on monthly demand peaks all year instead of four summer peaks, weakening savings from shutting down. Qualifying new or expanded connections of 75 MW or more face 15 years of minimum charges on at least 85% of contracted peak demand.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Bitget wins Dubai licence for spot and margin crypto trading",
+      "summary": "Dubai's virtual assets regulator VARA licensed Bitget's local entity on Wednesday. Once it gets operational approval, the exchange plans to offer eligible UAE residents dirham deposits and withdrawals and trading with up to 5x leverage. Futures, copy trading and bots are excluded.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
