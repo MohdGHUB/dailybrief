@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:42:03+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Housing finance payouts begin as ministry delivers first homeownership services",
+      "summary": "The Housing and Urban Planning Ministry has started delivering the first batch of homeownership services to beneficiaries. Eskan Bank and other participating banks have begun disbursing housing finance to citizens who meet the eligibility rules.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416423"
+        }
+      ]
+    },
+    {
+      "title": "Shura approves Bahrain and Switzerland investment agreement",
+      "summary": "The Shura Council unanimously approved a bilateral investment agreement with Switzerland. It is expected to open more cross-border business opportunities, improve protection for investors and support possible technology transfers.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416422"
+        }
+      ]
+    },
+    {
+      "title": "Municipal council terms could be extended in line with Parliament",
+      "summary": "The Shura Council unanimously approved a decree-law letting municipal councils and the Capital Trustees Board extend their terms to match Parliament's whenever a royal order prolongs the legislative term. The aim is to avoid legal uncertainty and any break in municipal services.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416421"
+        }
+      ]
+    },
+    {
+      "title": "Minister says complete applications for separate electricity meters are not rejected",
+      "summary": "Electricity and Water Affairs Minister Yasser Humaidan said applications for independent property meters are approved if they meet all requirements. Incomplete applications are returned to be completed, without the applicant having to start again.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416326"
+        }
+      ]
+    },
+    {
+      "title": "Second case against crypto Ponzi operator dismissed on double jeopardy grounds",
+      "summary": "The High Criminal Court dismissed charges in a second trial of a 45-year-old Bahraini who ran an unlicensed crypto trading platform. He had already been jailed for five years and fined BD 100,000 for taking BD 382,000 from 19 victims.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416418"
+        }
+      ]
+    },
+    {
+      "title": "AAOIFI signs agreement to establish its headquarters",
+      "summary": "The Islamic finance standard-setter AAOIFI has signed an agreement to establish its headquarters, according to the headline; further details were not available.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416325"
+        }
+      ]
+    },
+    {
+      "title": "Water Resources Council pushes to diversify supply",
+      "summary": "Deputy Prime Minister Shaikh Khalid bin Abdulla Al Khalifa chaired the Water Resources Council and said diversifying water sources and using water more efficiently are key to Bahrain's water security and future development needs.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416431"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "US Senate confirms new SEC and CFTC commissioners",
+      "summary": "On Sunday the Senate confirmed Kristin Johnson and Steven Levine to the SEC, and Matthew Rowland and Nathan Anonick to the CFTC. Both agencies had been run only by Republicans, and the new members join as they take on wider roles over crypto, tokenization and prediction markets.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+        }
+      ]
+    },
+    {
+      "title": "Block to pay $964M over Cash App anti-money laundering failures",
+      "summary": "Block admitted failing to run an effective anti-money laundering programme from 2019 to 2023, including Bitcoin risks on Cash App. It agreed to a $200 million penalty and $764.4 million forfeiture under a three-year deferred prosecution deal, with a $200 million credit for earlier fines.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin hovers near $45,000 as Japan lifts rates to a 31-year high",
+      "summary": "The Bank of Japan raised its key rate to 1.5%, adding to pressure on risk assets after recent ECB and Fed hikes. Bitcoin is down nearly half this year, and US spot Bitcoin ETFs saw $1.15 billion of outflows over six days, while Ether briefly retook the No. 2 spot from USDT.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin developers revise quantum security plan as Waystone",
+      "summary": "Pieter Wuille published Waystone, dropping the disputed Tripwire rule that would have automatically restricted spending if cryptography was broken. It proposes a new P2MR address type letting users choose P-521, quantum-resistant SHRINCS signatures, or both. Debate among developers continues.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
+        }
+      ]
+    },
+    {
+      "title": "Aave weighs up to $53M from treasury to clear Kelp exploit debt",
+      "summary": "A proposal would see Aave put up to 39,639 ETH into the DeFi United recovery effort to settle 52,964 WETH of bad debt on Ethereum left by April's Kelp bridge exploit. A separate 29,835 WETH shortfall on Arbitrum awaits the end of court proceedings over frozen funds.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Attacker takes $5 million from doge.gay bridge after minting fake DOGE",
+      "summary": "According to the headline, an attacker minted a huge amount of fake DOGE on the doge.gay bridge and made off with about $5 million.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+        }
+      ]
+    }
+  ]
+}
