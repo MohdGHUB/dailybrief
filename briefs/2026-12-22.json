@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:37:44+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "MPs propose tripling vehicle registration renewal fees for expatriates",
+      "summary": "A parliamentary proposal led by MP Jalal Al Mahfoodh would add Article 27 (bis) to the Traffic Law, raising expatriates' renewal fee from BD 15 to BD 50 for a first car and BD 100 for each additional vehicle.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416519"
+        }
+      ]
+    },
+    {
+      "title": "Crackdown on illegal worker housing records 1,572 violations this year",
+      "summary": "Municipalities Minister Wael Al Mubarak said 1,572 violations involving properties used as shared housing for foreign workers were recorded this year, with 220 fixed. The Capital Governorate accounted for 40pc, followed by Northern 25pc, Southern 22pc and Muharraq 13pc.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416522"
+        }
+      ]
+    },
+    {
+      "title": "Tamkeen supported more than 26,000 job and career opportunities in 2026",
+      "summary": "The Labour Fund (Tamkeen) backed over 26,000 employment and career development opportunities for Bahrainis this year and supported more than 9,500 enterprises, its board heard at a meeting chaired by Shaikh Isa bin Salman bin Hamad Al Khalifa.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416543"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain has the GCC's smallest debt maturity wall for 2027 to 2031",
+      "summary": "A Kamco Invest fixed-income report says Bahrain faces the lowest five-year bond and sukuk maturities in the GCC, at $25.8 billion between 2027 and 2031, leaving it well placed for the coming refinancing cycle.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416403"
+        }
+      ]
+    },
+    {
+      "title": "EWA upgrades text alerts for unusually high water use",
+      "summary": "The Electricity and Water Authority has improved its automatic alert service, which analyses meter readings and sends subscribers a text message when consumption rises, helping them spot leaks and act early.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416524"
+        }
+      ]
+    },
+    {
+      "title": "Autumn Fair returns January 24 with more than 800 exhibitors",
+      "summary": "Exhibition World Bahrain will host the 37th Autumn Fair from January 24 to February 2, 2027, with over 800 exhibitors from more than 20 countries. Free visitor registration is now open on the fair's website.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416504"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Bitcoin slides toward $45,000 on Iran tensions and ETF outflows",
+      "summary": "Bitcoin fell 3% to about $45,054 on Monday after Iran threatened to break the US naval blockade, lifting oil prices. US spot Bitcoin ETFs lost about $902 million last week, and markets price an 83% chance of another Fed rate hike in January.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Court orders Galaxy Digital to pay BitGo $100 million over failed merger",
+      "summary": "A Delaware Chancery judge ruled Galaxy wrongfully walked away from its 2022 deal to buy BitGo, rejecting its claim that BitGo's accounts breached SEC guidance SAB 121. Galaxy must pay the $100 million termination fee plus interest.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
+        }
+      ]
+    },
+    {
+      "title": "Congress passes ban on prediction market bets tied to war and death",
+      "summary": "The House passed the bipartisan DEATH BETS Act, already approved by the Senate in November, writing a ban on contracts tied to war, terrorism, assassination and deaths into federal law. It now goes to President Trump, while gaming groups warn of side effects on sports betting.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425"
+        }
+      ]
+    },
+    {
+      "title": "Hong Kong orders crypto brokers to halt withdrawals without proper safeguards",
+      "summary": "The SFC told licensed crypto brokers to stop withdrawal services unless they can detect and block unauthorised transfers across the whole process. It reviewed four incidents where weak access controls and poorly stored credentials led to client losses.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325"
+        }
+      ]
+    },
+    {
+      "title": "Strategy triples weekly Bitcoin buying to 1,500 BTC",
+      "summary": "Strategy bought 1,500 BTC for $68.3 million at an average $45,551, taking its holdings to 855,000 BTC. It raised $629.5 million from share sales and spent $328.3 million buying back STRC preferred shares.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
+        }
+      ]
+    },
+    {
+      "title": "Casa warns users of phishing after customer data breach",
+      "summary": "Bitcoin self-custody firm Casa said an outsider accessed its subscription system on Dec. 13, exposing emails, subscription tiers and some names, but no keys, balances or addresses. Users should expect targeted phishing attempts.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
