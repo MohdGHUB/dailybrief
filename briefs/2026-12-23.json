@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T12:03:35+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Parliament approves 10pc tax on corporate profits",
+      "summary": "MPs passed the corporate tax bill on Tuesday, moving it a step closer to law. Finance Minister Shaikh Salman bin Khalifa Al Khalifa said first payments would fall due in 2028, with substantial deductions for firms that hire more Bahrainis and raise their pay.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416614"
+        }
+      ]
+    },
+    {
+      "title": "Minister says shoppers will be shielded from unjustified price rises after new tax",
+      "summary": "Dr Mohammed Al Olaiwi, who chairs Parliament's services committee, warned that businesses could pass the corporate tax on to customers. The finance minister replied that existing consumer protection mechanisms will stay in place.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416615"
+        }
+      ]
+    },
+    {
+      "title": "MPs back BD 350 minimum salary for new workers' social insurance contributions",
+      "summary": "Parliament approved a royal decree setting BD 350 as the lowest salary used to calculate social insurance contributions for newly registered workers. It aims to strengthen pension funds and improve future benefits, and now goes to the Shura Council.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416613"
+        }
+      ]
+    },
+    {
+      "title": "MP drafts proposal for income tax on high earners",
+      "summary": "MP Eman Shuwaiter is preparing legislation to tax high annual personal incomes, modelled on Oman's approach. It was announced by MP Zainab Abdulamir, rapporteur of the financial and economic affairs committee, and is still at the drafting stage.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416616"
+        }
+      ]
+    },
+    {
+      "title": "No sign of widespread job cuts or closures, labour minister tells MPs",
+      "summary": "Labour and Legal Affairs Minister Yousif Khalaf said there are no indications of mass layoffs or business closures despite economic challenges since the Iranian attacks in March. The ministry is checking labour market indicators daily.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416612"
+        }
+      ]
+    },
+    {
+      "title": "Rera simplifies licensing for property valuers",
+      "summary": "The Real Estate Regulatory Authority has cut the steps for valuer licensing on Bahrain.bh from six to four. Issuing, renewing, updating and cancelling a licence are now handled in one digital service.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416626"
+        }
+      ]
+    },
+    {
+      "title": "King opens restored Isa Al Kabeer Palace and Pearling Path in Muharraq",
+      "summary": "His Majesty King Hamad inaugurated both sites as part of the Muharraq development project. Housing Minister Amna Al Romaihi said the project covers two square kilometres, developing neighbourhoods and main streets while keeping the area's historic character.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416656"
+        }
+      ]
+    },
+    {
+      "title": "Isa Town residents complain about delivery fleet near Al Quds Market",
+      "summary": "The Capital Trustees Board inspected the market in Block 815 on Tuesday after residents complained of parking shortages, traffic safety risks and late-night noise linked to a delivery company operating in the shopping complex.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416621"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "US lawmakers urge banks and crypto firms to adopt post-quantum security now",
+      "summary": "A bipartisan group of House lawmakers wrote to 48 financial industry organisations, including four crypto groups, urging an immediate move to post-quantum cryptography as AI advances quickly. Ethereum and Bitcoin developers are already working on upgrades.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin steady near $45,000 as December ETF outflows approach $2 billion",
+      "summary": "Bitcoin traded around $45,309 on Tuesday, flat on the day, while chip stocks fell. US spot Bitcoin ETFs lost another $216.7 million on Monday, taking December net outflows to about $1.9 billion. Investors await US PCE inflation data on Wednesday.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Turkish exchange Paribu to cover losses after hot wallet theft",
+      "summary": "Paribu confirmed unauthorised withdrawals from its hot wallets on Tuesday and said it will repay all losses, which it says hit a very small share of customer funds. Deposits have reopened but withdrawals remain suspended. The exchange has over 7 million users.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Circle commits $300 million to derivatives partnership with Variational",
+      "summary": "The USDC issuer's commitment includes a $100 million Series B investment and a jointly built institutional trading platform. Variational's Omni platform will move to Circle's Arc blockchain, and is expected to bring over $200 million in USDC deposits and liquidity.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+        }
+      ]
+    },
+    {
+      "title": "Russia's lower house backs prison terms for illegal crypto mining",
+      "summary": "The State Duma passed a bill with fines of up to 1.5 million rubles ($18,000) for unregistered miners and up to five years in prison for the most serious cases. It still needs approval from the upper house and the president's signature.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "US regulator sues California over its case against Kalshi",
+      "summary": "The CFTC filed suit on Monday to block California's action against the prediction market, arguing that federal law gives it authority over such contracts. California, which calls them illegal sports betting, is the 13th state the agency has sued on the issue.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593"
+        }
+      ]
+    }
+  ]
+}
