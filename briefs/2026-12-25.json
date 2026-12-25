@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:01:58+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Shura Council to debate 10pc corporate tax on Sunday",
+      "summary": "The bill, already passed by MPs, is expected to raise around BD 140 million a year. The council's financial and economic affairs committee has recommended approval, saying the tax would diversify government revenue and support long-term finances.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416844"
+        }
+      ]
+    },
+    {
+      "title": "King ratifies state budget for 2027 and 2028",
+      "summary": "His Majesty King Hamad issued Law 45 of 2026, which approves the state budget for the next two fiscal years. Both Parliament and the Shura Council had already passed it.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416843"
+        }
+      ]
+    },
+    {
+      "title": "Shura to vote on Islamic Development Bank funding for industry and roads",
+      "summary": "Two financing agreements cleared by Parliament go to the Shura Council on Sunday. One provides $330.07 million to expand Salman Industrial City, and the other $180.72 million to develop King Faisal Highway.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416846"
+        },
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416845"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain prepares licences for influencers and online advertisers",
+      "summary": "The Information Ministry is finalising rules to license professional influencers, content creators and online advertisers. It has received 33 complaints about media and advertising content on social media through the Tawasul system.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416847"
+        }
+      ]
+    },
+    {
+      "title": "Housing ministry hands over homes and finance under 6,000-service package",
+      "summary": "The ministry is continuing to deliver homeownership services and pay out housing finance to Bahraini families under a package of more than 6,000 services. It follows royal directives to provide 50,000 new homes to citizens.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416813"
+        }
+      ]
+    },
+    {
+      "title": "Government offices to close on January 1 for New Year",
+      "summary": "A circular issued on Thursday by His Royal Highness Prince Salman bin Hamad Al Khalifa, Crown Prince and Prime Minister, confirms that ministries, state departments and public institutions will be closed on January 1, 2027.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416850"
+        }
+      ]
+    },
+    {
+      "title": "Customs clearance authorisations now completed automatically",
+      "summary": "The Interior Ministry has upgraded the digital service that lets traders and individuals authorise clearance offices to act for them. Applications now take three steps instead of four and no longer need a working day to process.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416812"
+        }
+      ]
+    },
+    {
+      "title": "Revamped King Faisal Corniche opens in Manama",
+      "summary": "The seafront was officially inaugurated on Thursday, completing the first phase of a BD 4.9 million redevelopment. It includes a newly paved course for walking, jogging and cycling.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416840"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "US Treasury sets final rules for state oversight of stablecoins",
+      "summary": "Issuers with up to $10 billion outstanding can choose state supervision if state rules are substantially similar to federal ones. Eligible state-licensed issuers can keep operating for up to 12 months during reviews. The GENIUS Act takes effect on January 18, 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin climbs close to $50,000 ahead of large options expiry",
+      "summary": "Bitcoin rose 5.9% on Thursday to $49,756 as Iran tensions eased and the US-China truce was extended. Around $9.5 billion in options expire on Friday in thin holiday trading. It is still down about 43% this year, and US spot ETFs face their first year of net outflows.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Russia's largest bank adds Bitcoin and Ether trading to its app",
+      "summary": "Sberbank customers can now trade both coins in rubles through its Android and web services, weeks after Russia opened regulated crypto trading on December 1. Non-qualified investors can buy up to 300,000 rubles ($3,600) a year. USDT trading is planned for early 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Most South Korean banks and brokers surveyed plan stablecoin deals",
+      "summary": "A Bank of Korea survey of 31 firms found 71% plan stablecoin partnerships or investments, against 16.1% active now. The central bank warned that risk controls may be lagging, with only 14.3% covering hacking and system failures in contingency plans.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Butter Network users told to revoke wallet permissions after $3.2 million exploit",
+      "summary": "Attackers used existing token approvals to drain wallets across several blockchains, security firm Blockaid estimates. The cross-chain protocol asked users to cancel permissions given to its Router V3 contract, which can stay active long after a trade.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Paribu says hackers took $13.6 million as withdrawals restart",
+      "summary": "The Turkish exchange has now put a figure on Tuesday's hot wallet theft, which involved 39 transactions in 12 minutes. About $9.9 million remained unmoved in 17 Ethereum wallets as of Wednesday. Withdrawals are being restored in stages.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
