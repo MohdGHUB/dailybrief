@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:08:20+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Shaikh Nasser bin Hamad appointed First Deputy Prime Minister",
+      "summary": "His Majesty King Hamad issued a decree on Saturday naming Shaikh Nasser bin Hamad Al Khalifa as First Deputy Prime Minister and National Security Adviser. The appointment took effect on the day it was issued.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416962"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain condemns Houthi missile attack on Riyadh region",
+      "summary": "A cruise missile fired towards the Saudi capital's region was intercepted, but falling debris killed two women, one Egyptian and one Syrian. Another 24 people were injured, including eight Saudi citizens.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416966"
+        }
+      ]
+    },
+    {
+      "title": "Beyon agrees to sell its 96% stake in Jordan's Umniah to stc Group",
+      "summary": "The two groups have signed a binding agreement for stc to take over Beyon's holding in Umniah, one of Jordan's main telecom operators. Beyon says the sale is part of its strategy to realise value from its investments and allocate capital better.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416989"
+        }
+      ]
+    },
+    {
+      "title": "MPs seek debate on whether paid Bahrainisation scheme is working",
+      "summary": "Ten MPs, led by Dr Hisham Al Asheeri, question whether the parallel Bahrainisation system encourages hiring of citizens or just lets companies pay extra to keep relying on foreign workers. Parliament is due to vote on holding the debate on Tuesday.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416900"
+        }
+      ]
+    },
+    {
+      "title": "Ministry to study fine relief for homeowners with sudden water leaks",
+      "summary": "Homeowners can be fined up to BD 300 when water spills onto public roads. The municipalities ministry will study a special mechanism for emergency plumbing failures, but rejected a proposed grace period before violations are recorded.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416939"
+        }
+      ]
+    },
+    {
+      "title": "Salman Town dialysis unit proposal heads to Cabinet",
+      "summary": "Northern Municipal Council members unanimously rejected the Health Ministry's decision not to support a dialysis unit at the new Hussain Ali Yateem Health Centre. They argue that patients should not have to travel long distances for treatment.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416886"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain Chamber sets 46 goals for its 12 sector committees",
+      "summary": "The roadmap for the chamber's 31st term aims to tackle problems specific to each industry and make the private sector more competitive. Progress on reforming laws, regulations and procedures will be tracked with measurable indicators.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416824"
+        }
+      ]
+    },
+    {
+      "title": "New Year's Eve fireworks planned at seven locations",
+      "summary": "Displays will light up seven spots around Bahrain at midnight on December 31. They close the Celebrate Bahrain season, the annual festival run by the Bahrain Tourism and Exhibitions Authority.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416936"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Coinbase hit by Christmas Day theft estimated at $86 million",
+      "summary": "Attackers exploited a bug in how the exchange processes deposits to steal company funds. Coinbase says customer money was not affected and the bug is fixed, but has not confirmed the amount. The Block's estimate, based on blockchain data, exceeds last quarter's operating income of $61.7 million.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+        }
+      ]
+    },
+    {
+      "title": "North Korean hackers breached Binance staff computers, report says",
+      "summary": "At least five employees, two of them executives, were compromised in earlier undisclosed hacks, the Wall Street Journal reported. Binance says no funds were lost in them. There is no evidence they helped a separate North Korean group steal about $6.3 billion from Binance on October 29.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin passes $50,000 for the first time in two weeks",
+      "summary": "Bitcoin reached $50,667 on Christmas Day, after US spot ETFs took in $281.7 million on Christmas Eve, their best day in over two weeks. Research firm Glassnode warned that a fall below December's low of about $41,000 is still a real risk.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Lido moves staked Ether away from operator after security breach",
+      "summary": "Launchnodes is shutting down all the Ethereum validators it runs for Lido. An outside analysis puts the affected Ether at about $289 million, a figure Lido has not confirmed. The move should take about 20 days, and Lido says stETH holders do not need to act.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "UAE investors also give up stake in World Liberty's planned bank",
+      "summary": "After donating their 49% stake in Trump-linked World Liberty Financial, the investors have also exited the parent of its proposed trust bank, CNBC reported. The bank, meant to issue the USD1 stablecoin, won preliminary conditional US approval in August.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"
+        }
+      ]
+    },
+    {
+      "title": "Singapore police and Tether recover $3.8 million within six hours",
+      "summary": "Police traced about $4 million stolen in November across several blockchains to a single wallet holding USDT, then recovered most of it with Tether's help. Tether says it has frozen more than $3.7 billion in assets over the past 12 months.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
