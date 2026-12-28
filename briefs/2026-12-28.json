@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T12:39:20+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Shura Council passes 10% corporate tax, sending it to the King",
+      "summary": "The tax applies to yearly net profits above BD 200,000 and is expected to raise BD 140 million a year, with most businesses exempt. The vote was unanimous and the law now awaits ratification. The finance minister said it will also reward firms for hiring citizens and raising their pay.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417002"
+        },
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417001"
+        }
+      ]
+    },
+    {
+      "title": "King Faisal Highway to get $203 million upgrade",
+      "summary": "The project aims to lift capacity from 14,000 to 21,000 vehicles an hour and cut journey times on the Manama route from 20 minutes to three. The Islamic Development Bank will finance most of the cost, with the government covering the rest.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417025"
+        }
+      ]
+    },
+    {
+      "title": "New BD 2 customs fee for personal shipments",
+      "summary": "A BD 2.000 service fee will be charged for clearing shipments of a personal nature, under a decision by the Interior Minister published in the Official Gazette. It is added to the customs fee schedule set in 2017.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417000"
+        }
+      ]
+    },
+    {
+      "title": "Salman Industrial City to expand under $341 million project",
+      "summary": "Bahrain is preparing a $341.22 million development project to enlarge Salman Industrial City, one of the country's industrial areas.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417026"
+        }
+      ]
+    },
+    {
+      "title": "Beyon's sale of Jordan's Umniah valued at $575 million",
+      "summary": "Beyon and stc Group have now disclosed the price for the 96% stake in the Jordanian telecom operator, after announcing their binding agreement. The figure includes Umniah's holding in FiberTech.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417011"
+        }
+      ]
+    },
+    {
+      "title": "Six on trial over death after Dry Dock Highway crash",
+      "summary": "Three Indian and three Pakistani nationals are being tried over the death of an Indian national who was allegedly run over and killed following a car crash. The defendants are aged between 23 and 41.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417015"
+        }
+      ]
+    },
+    {
+      "title": "Isa Town market cooling works due to finish within four months",
+      "summary": "The project to add cooling and thermal insulation at Isa Town Traditional Market is 11% complete, the Southern Municipal Council was told. It is meant to make the market more comfortable for vendors and shoppers, especially in summer.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417003"
+        }
+      ]
+    },
+    {
+      "title": "New rules protect professional athletes' contracts and pay",
+      "summary": "A General Sports Authority resolution sets out how athletes' contracts, salaries and disputes must be handled. It places clear obligations on sports federations and other organisations that employ professional players.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1416999"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Mt. Gox moves $1.66 billion in bitcoin after six-month pause",
+      "summary": "The collapsed exchange sent about 34,358 BTC to new, unidentified wallets, which may still be its own. If they belong to someone else, Mt. Gox would have under 29 BTC left. Its trustee has until October 31, 2027 to finish repaying creditors.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+        }
+      ]
+    },
+    {
+      "title": "Crypto sees a record number of hacks over Christmas",
+      "summary": "At least 13 projects and platforms were attacked over three days, with estimated losses above $8 million before counting Coinbase, which has not disclosed its figure. Banks in India, Cambodia, Singapore and Malaysia also suspended or limited online services after cyberattacks.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin falls back to about $48,500 after Christmas rise",
+      "summary": "The price on Monday was about 4% below its Christmas Day high of $50,681. Glassnode said the holiday rally came on thin trading. Bitcoin has dropped between Christmas and New Year's Eve in seven of the past 10 years.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin mining difficulty heads for its first yearly fall",
+      "summary": "Difficulty, a measure of how hard it is to mine a block, dropped 5.94% on Sunday and is 14.6% lower than at the start of 2026. Weak prices have pushed miners to switch off machines. JPMorgan estimated in November that producing one bitcoin costs about $86,000.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
+        }
+      ]
+    },
+    {
+      "title": "Israeli officer charged over Polymarket bets on Iran strikes",
+      "summary": "Prosecutors accuse an Air Force reserve major of using classified information to bet on Israeli and US strikes on Iran in June 2025. The Block's review of the account found two matching bets that made about $45,900 in profit.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888"
+        }
+      ]
+    },
+    {
+      "title": "China warns of crypto mining malware aimed at AI developers",
+      "summary": "The Windows malware uses victims' computers to mine more than 30 cryptocurrencies and steals logins from AI coding tools, chat apps and 18 browsers. Separately, China has proposed widening its mining ban to cover equipment makers, mining pools and software.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
