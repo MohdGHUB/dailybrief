@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T11:37:50+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "BD 60 million support programme ordered for private companies",
+      "summary": "Deputy King Prince Salman bin Hamad directed the liquidity programme while chairing Monday's Cabinet meeting. It is meant to help private businesses keep growing, develop their operations and stay viable over the long term.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417104"
+        },
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417069"
+        }
+      ]
+    },
+    {
+      "title": "Changes to electronic transactions law are ratified",
+      "summary": "Law 46 of 2026, which amends the 2018 Electronic Communications and Transactions Law, was issued on Monday after approval by both chambers. One revised article says nobody can be made to deal electronically without their express or implied consent, unless another law requires it.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417102"
+        }
+      ]
+    },
+    {
+      "title": "MP proposes raising unemployment benefit to 80% of past salary",
+      "summary": "Jalal Al Mahfoodh wants to amend the unemployment insurance law so that jobless Bahrainis receive 80% of their previous average salary each month, up from 60% now. It is still only a proposal.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417100"
+        }
+      ]
+    },
+    {
+      "title": "Home deeds handed out in drive for 6,000 housing services",
+      "summary": "The Housing and Urban Planning Ministry is still distributing ownership deeds and agreements and processing housing finance applications. The nationwide drive aims to provide more than 6,000 housing services and follows royal directives to deliver 50,000 new homes.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417101"
+        }
+      ]
+    },
+    {
+      "title": "Furniture shop closed after complaints about late deliveries",
+      "summary": "The Industry and Commerce Ministry shut the retailer after repeated complaints that it missed agreed delivery dates. It is also barred from taking new orders or payments for new purchases, under the Consumer Protection Law.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417114"
+        }
+      ]
+    },
+    {
+      "title": "Rain forecast from Wednesday, with temperatures falling to 12C",
+      "summary": "Scattered showers are expected from Wednesday until Friday, covering New Year's Eve and New Year's Day. Colder weather will follow over the weekend, according to the Meteorological Directorate.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417076"
+        }
+      ]
+    },
+    {
+      "title": "Strong demand for BD 70 million treasury bill issue",
+      "summary": "This week's government treasury bills were oversubscribed by 159%. The bills mature in 91 days and were issued by the Central Bank of Bahrain on the government's behalf.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417086"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "Putin signs law bringing prison terms for illegal crypto mining",
+      "summary": "The most serious cases, including those involving organised groups, carry up to five years in prison or fines of up to 2.5 million rubles ($30,400). The law takes effect 10 days after its publication on Monday. Mining remains legal in Russia for registered businesses.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
+        }
+      ]
+    },
+    {
+      "title": "Coinbase attacker prepared for about 19 months, investigators say",
+      "summary": "Analytics firm BitOK traced 340 test operations across several exchanges back to May 2025. It estimates that $87.6 million was stolen on Christmas Day by reusing about $409,000 in USDC. Coinbase has shared details of the flaw with other exchanges.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Vietnam licenses its first crypto exchange",
+      "summary": "SCEX, which has about $385 million in capital, was approved under a pilot programme. Local investors have six months before trading on unlicensed platforms could lead to administrative penalties or criminal prosecution.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin dips on US strikes on Cuba, then recovers to about $48,800",
+      "summary": "Bitcoin fell as low as $47,644 on Monday as US stocks also dropped. US spot Bitcoin ETFs still took in $147.9 million that day, making $449.4 million over three sessions. They remain on course for their first year of net outflows, at about $7.4 billion.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Nomura to sell its crypto arm Laser Digital to UK broker Marex",
+      "summary": "The Japanese group is selling its entire stake for an undisclosed price, with completion expected in the first half of 2027 if regulators approve. Laser Digital had trading losses in late 2025, but Nomura says digital assets remain a core business.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905"
+        }
+      ]
+    },
+    {
+      "title": "Strategy pauses bitcoin buying to repurchase preferred shares",
+      "summary": "The company raised $300 million by selling common stock during Christmas week. It spent $242.6 million of that buying back its STRC preferred shares and kept the rest as cash. Its holdings are unchanged at 855,000 BTC, bought at an average of $75,340 each.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
+        }
+      ]
+    }
+  ]
+}
