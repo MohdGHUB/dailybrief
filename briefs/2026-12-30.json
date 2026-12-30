@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:02:16+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "MPs back freeze on foreign worker fee increases for 2027",
+      "summary": "Parliament approved an urgent proposal to put off planned rises in work permit issue and renewal fees, and in monthly charges for foreign workers, throughout 2027. Supporters say private businesses need relief given regional and economic conditions.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417163"
+        }
+      ]
+    },
+    {
+      "title": "Parliament passes three-day weekend proposal to the Cabinet",
+      "summary": "MPs approved a plan to give government employees and public school staff Fridays, Saturdays and Sundays off. It had been under parliamentary consideration for more than two years and now goes to the Cabinet for review, so nothing changes yet.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417160"
+        }
+      ]
+    },
+    {
+      "title": "Ministry assigns 30 housing projects to long-delayed plot requests",
+      "summary": "The Housing and Urban Planning Ministry has allocated the projects across Bahrain to deal with old applications for residential plots. Some families have waited more than 23 years. Infrastructure work is being moved forward so plots can be handed over.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417162"
+        }
+      ]
+    },
+    {
+      "title": "Customs agreement with the UK clears Parliament",
+      "summary": "MPs unanimously approved the pact, which now goes to the Shura Council. It aims to increase information sharing between the two customs authorities, make trade procedures smoother and strengthen action on smuggling and commercial fraud.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417168"
+        }
+      ]
+    },
+    {
+      "title": "Bahrain signs two financial agreements with Kuwait",
+      "summary": "The signing brought together Finance Minister Shaikh Salman bin Khalifa and the acting head of the Kuwait Fund for Arab Economic Development. The ministers for electricity and water and for social development also attended.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417192"
+        }
+      ]
+    },
+    {
+      "title": "MPs ask government to review University of Bahrain fees",
+      "summary": "Students pay BD 240 to repeat a subject that normally costs BD 24, and summer courses carry an extra BD 50 charge. Parliament unanimously approved a proposal to reassess the charges and sent it to the Cabinet.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417164"
+        }
+      ]
+    },
+    {
+      "title": "Online service for inheritance certificates is upgraded",
+      "summary": "The Justice, Islamic Affairs and Waqf Ministry has developed its electronic service for requesting Sharia inheritance certificates, working with the Information and eGovernment Authority. The aim is simpler procedures and better service.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417191"
+        }
+      ]
+    },
+    {
+      "title": "Central bank's six-month sukuk draws heavy demand",
+      "summary": "The Central Bank of Bahrain said its monthly issue of short-term Ijara Murabaha Sukuk was oversubscribed by 314%.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417177"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "US judge halts approval of perpetual futures on single stocks",
+      "summary": "A New York district judge stayed the CFTC's approval for exchanges such as Kalshi, Coinbase and Bitnomial to offer the contracts, finding that the agency acted unlawfully. The judge said the products probably belong under the SEC. The case was brought by a group that includes Citadel Securities.",
+      "links": [
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+        }
+      ]
+    },
+    {
+      "title": "Ethereum to switch off a validator penalty over AI attack fears",
+      "summary": "A January 7 upgrade will temporarily stop automatic attester slashing, in case AI advances let attackers forge signatures and trigger mass penalties. Node operators must update their software, but ordinary users need not act. Slashing should return with quantum-resistant signatures.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Coinbase confirms losing about $87.5 million in Christmas Day hack",
+      "summary": "Its review found 298 attempted fake deposits across 54 accounts, using a flaw in how Solana deposits were verified. Coinbase spotted the problem in eight minutes and took 34 minutes to stop crediting them. It has added ownership checks and an automatic halt for Solana processing.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Russia to make crypto exchanges withhold tax on trading profits",
+      "summary": "A law signed on Monday requires exchanges, brokers and trust managers to deduct personal income tax from clients' ruble balances from 2028. Separate rules tax residents' crypto profits at 13% to 22% from January 2027. Qualifying USDT transactions are exempted from VAT.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "21Shares to close nine US crypto funds in January",
+      "summary": "Its Ethereum staking, Solana staking and Dogecoin ETFs will stop trading on January 28, joining six closures announced last week. Investors still holding shares by February 4 will be paid out in cash. An industry analyst expects more niche crypto funds to close in 2027.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Brasil Bitcoin exchange suspends access after suspected hack",
+      "summary": "Security firm Scam Sniffer estimates that $6.7 million left the Brazilian exchange's wallets across 15 blockchains. The exchange is investigating with authorities and has not confirmed the losses. It published its first proof-of-reserves report less than three weeks ago.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  ]
+}
