@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:30:51+03:00",
+  "sources_unavailable": [
+    "Daily Tribune",
+    "CoinDesk"
+  ],
+  "bahrain": [
+    {
+      "title": "Corporate income tax becomes law after ratification",
+      "summary": "Deputy King Prince Salman bin Hamad ratified and issued Law 47 of 2026 on Wednesday, bringing in the Corporate Income Tax Law. Parliament and the Shura Council had already approved it, with the Shura vote taking place on Sunday.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417298"
+        }
+      ]
+    },
+    {
+      "title": "Muharraq council wants abandoned houses rebuilt as family homes",
+      "summary": "The council unanimously approved a proposal under which neglected houses and empty plots in Muharraq and old Busaiteen could be acquired and redeveloped as housing for Bahraini families. It is a proposal at this stage.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417287"
+        }
+      ]
+    },
+    {
+      "title": "State bodies named in audit report get another month to reply",
+      "summary": "Parliament's financial and economic affairs committee has put off its decision on the National Audit Office's 2025-2026 report. Ministries, agencies and state-owned companies cited in it have a one-month extension to send any outstanding written responses.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417297"
+        }
+      ]
+    },
+    {
+      "title": "Councillors press EWA over new homes left without power and water",
+      "summary": "Muharraq councillors told the Electricity and Water Authority that residents should not learn that services are unavailable only after building a home. They asked for clearer information and quicker action on outstanding infrastructure problems.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417294"
+        }
+      ]
+    },
+    {
+      "title": "EWA develops two services for extra electricity connections",
+      "summary": "Citizens, residents, institutions and businesses can request additional high-voltage or low-voltage connections at sites where the infrastructure is already partly in place. The services are intended to make the connection process easier.",
+      "tag": "Business",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417286"
+        }
+      ]
+    },
+    {
+      "title": "Drivers urged to take care as rain and colder weather arrive",
+      "summary": "Scattered rain fell in parts of Bahrain early on Wednesday and more is expected over the next few days, along with a New Year cold snap. Wednesday's high was 23C. The General Directorate of Traffic asked road users to take precautions.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417288"
+        },
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417212"
+        }
+      ]
+    },
+    {
+      "title": "Police chief warns children are leaning on AI chatbots",
+      "summary": "Hidd Police Station head Colonel Dr Osama Bahar said children are relying more and more on AI chatbots. Parents are being encouraged to make time for distraction-free conversations so children do not depend on AI for emotional support.",
+      "tag": "News",
+      "links": [
+        {
+          "source": "Gulf Daily News",
+          "url": "https://www.gdnonline.com/Details/1417273"
+        }
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "title": "US agencies name the cryptography most at risk from AI advances",
+      "summary": "Five agencies, including the NSA, called for urgent moves away from pairing-based cryptography, which Ethereum validators use. They also urged a quick shift from Ed25519, used by Solana. Bitcoin's curve was not named but falls within a wider flagged category.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin briefly passes $51,000 as bets against it are wiped out",
+      "summary": "Bitcoin rose more than 7% on Thursday to a high of $51,629, then eased to about $50,650. Nearly $350 million in short positions were liquidated over 24 hours. The rise came despite Federal Reserve minutes showing most policymakers expect more rate increases.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "South Korea blocks $11.3 billion takeover of Upbit's operator",
+      "summary": "The Fair Trade Commission rejected Naver Financial's bid for Dunamu, saying it could restrict competition in eight markets. Upbit holds about 70% of the country's crypto exchange market. The two companies have agreed to renegotiate their share swap.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "Bittensor halts network after an estimated $39 million theft",
+      "summary": "Co-founder Jacob Steeves promised to repay affected users in the coming weeks. About $14.3 million in TAO tokens has been recovered, while $25 million was moved off the blockchain. He blamed a flaw in third-party technology, and TAO fell 13.7%.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    },
+    {
+      "title": "New York aligns stablecoin rules with federal GENIUS Act",
+      "summary": "From January 18, regulated crypto companies with approved listing policies can list qualifying stablecoins without individual approval, given 10 business days' notice. Existing New York-licensed issuers get one year to meet the new issuance requirements.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+        }
+      ]
+    },
+    {
+      "title": "Trump signs ban on US prediction market bets on war and death",
+      "summary": "The DEATH BETS Act bars federally regulated platforms from offering contracts on war, terrorism, assassination and individual deaths. Polymarket's offshore platform is not covered. One account there made at least $45,000 betting ahead of US strikes on Cuba.",
+      "links": [
+        {
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+        }
+      ]
+    }
+  ]
+}
